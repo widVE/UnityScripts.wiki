@@ -3,7 +3,7 @@
 
 # Buttons
 
-A set of scripts that lets you store buttons and input methods as `ScriptableObjects`. Many of the other scripts in this package use buttons in this way.  
+A set of scripts that lets you store buttons and input methods as [`ScriptableObjects`](https://docs.unity3d.com/Manual/class-ScriptableObject.html). Many of the other scripts in this package use buttons in this way.  
 Since buttons are `ScriptableObjects`, their settings can be edited by clicking on each button in the Project tab. These settings will be shared by any script using that same button object. If you need to use the same input with different settings for different scripts, simply create an additional `Button` object with the same input. Make sure to keep track of which button object is used for which script!
 
 # Creating Buttons
