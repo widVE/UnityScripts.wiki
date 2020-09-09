@@ -1,2 +1,2 @@
-*Namespace: WIDVE.Utilities*
+*Namespace: WIDVE.Utilities*  
 *Location: Utilities/Selection*
