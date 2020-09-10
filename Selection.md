@@ -1,10 +1,9 @@
 *__Namespace:__ WIDVE.Utilities*  
-*__Location:__ Utilities/Selection*
+*__Location:__ WIDVE Unity Scripts/Utilities/Selection*
 
-# Selection
 The Selection family of scripts provide ways to target and select various objects in the scene. There is also functionality for highlighting objects that can be selected.
 
-## Interfaces
+# Interfaces
 
 ### ISelectable
 This interface allows components to be selected. Components must implement the `Select` method, which is triggered when they are selected.
