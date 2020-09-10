@@ -1,5 +1,5 @@
 *__Namespace:__ WIDVE.Oculus*  
-*__Location:__ Oculus*
+*__Location:__ WIDVE Unity Scripts/Oculus*
 
 The Oculus scripts are designed for use with Oculus virtual reality devices.
 
