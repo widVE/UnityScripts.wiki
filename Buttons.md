@@ -10,13 +10,13 @@ Individual buttons can be created using the *Create/Button/...* menu.
 A set of the most commonly used buttons can be generated automatically by using the top menu item *WIDVE/Generate Mouse and Keyboard Buttons*. Buttons can be generated for other platforms as well.  
 When using a script that needs a `Button` object, clicking on the small dot next to the button field will bring up a popup menu showing all buttons available in the project. Choose one from here, or drag one in from the Project tab.
 
-## Examples
+### Examples
 
 The `MKBButton` class contains a good example of how to create buttons. For mouse and keyboard input, these buttons use Unity's built in input system. Currently, buttons exist for [Oculus](#Oculus) devices as well.
 
 # Components
 
-## ButtonEvent
+### ButtonEvent
 
 This is a simple component that invokes a UnityEvent in response to a button press. It requires a `ButtonFloat` that implements the `GetDown` method.
 
