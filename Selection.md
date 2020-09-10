@@ -24,8 +24,8 @@ The `Selector` component is an abstract class that is used for selecting and hig
 | `Layers` | Objects on these layers will be selected |
 | `HighlightLayers` | Objects on these layers will be highlighted |
 | `SeparateHighlightLayers` | If this is unchecked, HighlightLayers is unused. Instead, the Layers layer mask is used for both selection and highlighting |
-| `TriggerButton` | A [ButtonFloat](Buttons#ButtonFloat) that is used to activate a selection |
-| `TriggerThreshold` | When the TriggerButton exceeds this value, a selection is triggered |
+| `TriggerButton` | A [`ButtonFloat`](Buttons#ButtonFloat) that is used to activate a selection |
+| `TriggerThreshold` | When the trigger button exceeds this value, a selection is triggered |
 
 ### LaserPointer
 
