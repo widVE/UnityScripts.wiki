@@ -11,7 +11,7 @@ This interface allows components to be selected. Components must implement the `
 ### IHighlightable
 This interface lets components react to a Selector hovering over them, but not selecting them. The `StartHighlight` method is called when a `Selector` begins hovering over an object, and the `EndHighlight` methos is called when the `Selector` moves away.
 
-## Component
+# Components
 
 ### OnSelect
 The `OnSelect` component can be used to trigger a simple `UnityEvent` in response to a selection. This is the best method to set up a quick selectable object in the Inspector.
