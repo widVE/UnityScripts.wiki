@@ -37,6 +37,7 @@ The `FaceCamera` component serves as a simple billboarding script. It makes obje
 
 ### Fader
 *Designed to work alongside the `Interpolator` script*
+
 The `Fader` script is a simpler version of the `LerpMaterial` script. Rather than lerp all properties of a material, the `Fader` script simply adjust the alpha value of all Color properties between 0 and 1 based on the provided value.
 
 If the material being faded is already a transparent material, then the `FadeMode` should be set to `SingleMaterial`. If the initial material is opaque, then the `SeparateMaterials` mode should be used. In this mode, two materials can be specified. The `OpaqueMaterial` will be used whenever the `Fader's` alpha value is set to 1, otherwise the `TransparentMaterial` will be used.
