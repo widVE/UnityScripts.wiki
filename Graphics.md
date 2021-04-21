@@ -1,7 +1,6 @@
 *__Namespace:__ WIDVE.Graphics*  
-*__Location:__ Utilities/Graphics*
+*__Location:__ WIDVE Unity Scripts/Graphics*
 
-# Graphics
 The Graphics namespace contains an assortment of scripts and objects designed to make simple graphics techniques in Unity a bit easier to use.
 
 ## Render Pipeline notes
