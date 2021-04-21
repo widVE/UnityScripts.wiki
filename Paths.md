@@ -1,7 +1,7 @@
 *__Namespace:__ WIDVE.Paths*  
 *__Location:__ WIDVE Unity Scripts/Paths*
 
-The scripts in the Paths folder are designed for use with the [PathCreator](https://github.com/SebLague/Path-Creator) and [TubeRenderer](https://sixthsensor.dk/code/unity/tuberenderer/) assets. The Path scripts exist in their own assembly definition file, and will be included in the project only if the `WIDVE_PATHS` define constraint is set.
+The scripts in the Paths folder are designed for use with the [PathCreator](https://github.com/SebLague/Path-Creator) and [TubeRenderer](https://sixthsensor.dk/code/unity/tuberenderer/) assets. The Paths scripts exist in their own assembly definition file, and will be included in the project only if the `WIDVE_PATHS` define constraint is set.
 
 # Components
 
@@ -27,7 +27,7 @@ The `PathObjectSequence` components holds a sorted list of all objects placed on
 The `PathObserver` component extends the [`Observer`](Patterns/#Observer) component. It notifies other components when its associated path has been modified.
 
 ### PathPosition
-The `PathPosition` component is used to place an object on a path. It overrides the object's `Transform` and instead locks the object's position and rotation to a point along the path. The position along the path can also be changed from script.
+The `PathPosition` component is used to place an object on a path. It overrides the object's `Transform` and instead locks the object's position and rotation to a point along the path. The position along the path can be changed in the editor and through script.
 
 | Property | Description |
 | --- | --- |
