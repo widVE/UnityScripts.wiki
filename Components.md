@@ -1,12 +1,12 @@
 *__Namespace:__ WIDVE.Utilities*  
 *__Location:__ WIDVE Unity Scripts/Utilities/Components*
 
-Various components are available that don't fit neatly into any category. These components are described here.
+The *Utilities/Components* folder includes various components that don't fit neatly into any category.
 
 ### CursorSettings
 ![CursorSettings component](Images/cursor_settings.png)
 
-The `CursorSettings` component serves as a way to control cursor settings for the project in the inspector and through script. The given settings are applied during `Start` and can also be changed through script.
+The `CursorSettings` component serves as an interface to control cursor settings for the program. Cursor settings are applied during `Start` and can also be changed through script.
 
 | Property | Description |
 | --- | --- |
@@ -16,7 +16,7 @@ The `CursorSettings` component serves as a way to control cursor settings for th
 ### FollowTransform
 ![FollowTransform component](Images/follow_transform.png)
 
-The `FollowTransform` component provides a simple way to have one `GameObject's` `Transform` match the values of another `Transform` component. The object to follow is specified by a tag. The `FollowTransform` component will update its transform values to match the object being followed every `LateUpdate` during Play mode, and optionally during Edit mode as well.
+The `FollowTransform` component provides a simple way to have one `GameObject's` transform match the values of another `Transform` component. The object to follow is specified by a tag. The `FollowTransform` component will update its transform values to match the object being followed every `LateUpdate` during Play mode, and optionally during Edit mode as well.
 
 | Property | Description |
 | --- | --- |
@@ -28,7 +28,7 @@ The `FollowTransform` component provides a simple way to have one `GameObject's`
 ### Gizmo
 ![Gizmo component](Images/gizmo.png)
 
-The `Gizmo` component serves as a customizable way to draw gizmos during Edit mode, without having to hardcode gizmos into any specific script. It offers customizable properties for any type of gizmo that Unity supports. See Unity's [`Gizmo` page](https://docs.unity3d.com/ScriptReference/Gizmos.html) for complete details. Gizmos are drawn using the component's current `Transform` values.
+The `Gizmo` component serves as a customizable way to draw gizmos during Edit mode, without having to hardcode gizmos into any specific script. It offers customizable properties for any type of gizmo that Unity supports. See Unity's [Gizmo page](https://docs.unity3d.com/ScriptReference/Gizmos.html) for complete details. Gizmos are drawn using the component's current `Transform` values.
 
 | Property | Description |
 | --- | --- |
@@ -39,6 +39,7 @@ The `Gizmo` component serves as a customizable way to draw gizmos during Edit mo
 The `DrawMode` property exposes several options for when to draw the gizmo, described below:
 
 | Gizmo Draw Modes | Description |
+| --- | --- |
 | `Hidden` | Gizmo will not be drawn. |
 | `Always` | Gizmo will always be drawn, regardless of selection. |
 | `If Selected` | Gizmo will be drawn when the object is included in the current selection. |
