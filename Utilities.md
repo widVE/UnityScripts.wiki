@@ -21,7 +21,7 @@ This is a simple script designed for use with `UnityEvents`. It provides an inte
 ### IInterpolatable
 The `IInterpolatable` interface must be used by any component able to be controlled by an `Interpolator`. 
 
-| Property/Function | Description |
+| Property | Description |
 | --- | --- | --- |
 | `Enabled` | Returns whether this script is enabled. For components, should simply return the current `enabled` value. |
 | `FunctionWhenDisabled` | If `true`, the script will respond to changes in `Interpolator` value even when `Enabled` is `false`. |
