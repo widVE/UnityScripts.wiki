@@ -8,7 +8,7 @@ The Utilities namespace contains scripts that don't fit into any other specific 
 ### Interpolator
 ![Interpolator example](Images/interpolator.png)
 
-The `Interpolator` is a component that provides a simple inspector interface to control other components. It features a slider that is passed through an easing function to give a value between `0` and `1`. It also features a list of `GameObjects` that it affects. Any components on these objects that implement the `IInterpolatable` interface will be notified that the `Interpolator's` value has changed and will update accordingly. The slide value can be controlled in the inspector as well as through code and coroutines, described below.
+The `Interpolator` is a component that provides a simple inspector interface to control other components. It features a slider that is passed through an easing function to give a value between `0` and `1`. It also features a list of `GameObjects` that it affects. Any components on these objects that implement the `IInterpolatable` interface will be notified that the `Interpolator's` value has changed and will update accordingly. The slider value can be controlled in the inspector as well as through code and coroutines, described below.
 
 | Property | Description |
 | --- | --- |
@@ -18,7 +18,7 @@ The `Interpolator` is a component that provides a simple inspector interface to 
 
 | Function | Description |
 | --- | --- |
-| `SetRawValue(float rawValue)` | Sets the raw value to the given value. Has the same effect as updating the slider in the inspector. Calling this function will update any components controlled by the `Interpolator`. |
+| `SetRawValue(float rawValue)` | Sets `RawValue` to the given value. Has the same effect as moving the slider in the inspector. Calling this function will update any components controlled by the `Interpolator`. |
 | `LerpOverTime(float start, float end, float time)` | Starts a coroutine to interpolate `RawValue` from the `start` to the `end` value over the given `time`. |
 | `LerpOverTime(float value, float time)` | Starts a coroutine to interpolate `RawValue` from the current value to the given `value` over the given `time`. |
 | `LerpTo0(float time)` | Starts a coroutine to interpolate `RawValue` from `1` to `0` over the given `time`. |
@@ -33,7 +33,7 @@ The `Interpolator` also offers two events that are invoked whenever the slider v
 | `ValueChanged` | `float` | Invoked whenever the slider value has changed. Includes the new `Value` as an argument. |
 
 ### InterpolatorEvent
-This is a simple script designed for use with `UnityEvents`. It provides an interface so that an `Interpolator's` lerp methods can be called from a `UnityEvent` with customizable time values. It also provides a customizable envelope that can perform a more complicated interpolation sequence when the `PlayEnvelope()` function is called.
+This is a simple script designed for use with `UnityEvents`. It provides an interface so that an `Interpolator's` lerp methods can be called from a `UnityEvent` with customizable time values. It also provides a `Vector3` envelope that can perform a more complicated interpolation sequence when the `PlayEnvelope()` function is called.
 
 | Property | Description |
 | --- | --- |

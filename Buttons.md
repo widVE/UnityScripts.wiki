@@ -1,13 +1,15 @@
 *__Namespace:__ WIDVE.Utilities*  
 *__Location:__ WIDVE Unity Scripts/Utilities/Buttons*
 
-A set of scripts that lets you store buttons and input methods as [`ScriptableObjects`](https://docs.unity3d.com/Manual/class-ScriptableObject.html). Many of the other scripts in this package use buttons in this way.  
-Since buttons are `ScriptableObjects`, their settings can be edited by clicking on each button in the Project tab. These settings will be shared by any script using that same button object. If you need to use the same input with different settings for different scripts, simply create an additional `Button` object with the same input. Make sure to keep track of which button object is used for which script!
+A set of scripts that lets you store buttons and input methods as [`ScriptableObjects`](https://docs.unity3d.com/Manual/class-ScriptableObject.html). Many of the other scripts in this package use buttons in this way.
+
+Since buttons are `ScriptableObjects`, their settings can be edited by clicking on each button in the Project tab. These settings will be shared by any script using that same button object. If you need to use the same input with different settings for different scripts, simply create an additional `Button` object with the same input.
 
 ## Creating Buttons
 
 Individual buttons can be created using the *Create/Button/...* menu.  
-A set of the most commonly used buttons can be generated automatically by using the top menu item *WIDVE/Generate Mouse and Keyboard Buttons*. Buttons can be generated for other platforms as well.  
+A set of the most commonly used buttons can be generated automatically by using the top menu item *WIDVE/Generate Mouse and Keyboard Buttons*. Buttons can be generated for other platforms as well.
+
 When using a script that needs a `Button` object, clicking on the small dot next to the button field will bring up a popup menu showing all buttons available in the project. Choose one from here, or drag one in from the Project tab.
 
 ### Examples
@@ -29,9 +31,9 @@ All buttons inherit from the `Button<T>` base class. The generic parameter deter
 
 | Property | Description |
 | --- | ---|
-| Smoothing | The smoothing curve influences the final button output based on the raw input value. Both dimensions of the curve should remain in the range [0, 1] |
-| Multiplier | The button's output value will be multiplied by this amount. Can be used to quickly invert a button's output |
-| Active | When inactive, a button should always return a value of 0 |
+| `Smoothing` | The smoothing curve influences the final button output based on the raw input value. Both dimensions of the curve should remain in the range [0, 1] |
+| `Multiplier` | The button's output value will be multiplied by this amount. Can be used to quickly invert a button's output |
+| `Active` | When inactive, a button should always return a value of 0 |
 
 #### GetSmoothedFloat
 
