@@ -24,7 +24,7 @@ The `Pathmovement` component moves an object along a path in response to button 
 The `PathObjectSequence` components holds a sorted list of all objects placed on a path. It can be used to access and iterate over all objects on a path. It is updated automatically when new objects are placed on the path or removed from the path.
 
 ### PathObserver
-The `PathObserver` component extends the [`Observer`](Patterns/#Observer) component. It notifies other components when its associated path has been modified.
+The `PathObserver` component extends the `Observer`component. It notifies other components when its associated path has been modified.
 
 ### PathPosition
 The `PathPosition` component is used to place an object on a path. It overrides the object's `Transform` and instead locks the object's position and rotation to a point along the path. The position along the path can be changed in the editor and through script.
