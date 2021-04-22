@@ -8,6 +8,8 @@ The `SceneObject` class allows `Scenes` to be stored as `ScriptableObjects`. Thi
 
 The `SceneObject` class contains several static events that are invoked whenever a `SceneObject` is loaded, unloaded, opened (editor only), or closed (editor only). These events are not invoked when the underlying `Scene` is loaded through other methods; they are only invoked if the `Scene` is loaded via the `SceneObject's` load, unload, open, or close functions.
 
+`SceneObjects` can be created from the *Create/Utilities/...* menu.
+
 | Property | Description |
 | --- | --- |
 | `ScenePath` | The path of the underlying `Scene` asset. |

@@ -4,7 +4,7 @@ To install the UnityScripts package, first clone the UnityScripts repository som
 
 Next, within an existing Unity project, open the Package Manager window. Select the <kbd>+</kbd> icon at the top left and click **Add package from disk...**
 
-![Image of Package Manager installation window](Images/wYWaKTUSB1.png)
+![Image of Package Manager installation window](Images/package_installation.png)
 
 Navigate to the *WIDVE Unity Scripts* directory and select the file **package.json**.
 

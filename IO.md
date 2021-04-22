@@ -10,6 +10,8 @@ A `DataFile` is a wrapper for a file on disk. The file can be located in the Ass
 
 `DataFile` is an abstract class; operations for specific types of files are contained in their own classes. Properties that are common to all files are described below.
 
+Data file objects can be created from the *Create/DataFile/...* menu.
+
 | Property | Description |
 | --- | --- |
 | `Filename` | Name of the file. |
@@ -35,8 +37,6 @@ A `DataFile` is a wrapper for a file on disk. The file can be located in the Ass
 | `Append` | Each write will be appended to the end of the file. |
 | `ReadOnly` | Trying to write to the file will do nothing. |
 | `Increment` | If the file already exists, the filename will be incremented. Data will be appended to the incremented file. |
-
-Data file objects can be created from the `Create/DataFile/...` menu.
 
 ### DataFileText
 The `DataFileText` class is an abstract class that contains logic for writing text-based files.
